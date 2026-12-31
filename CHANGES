@@ -1,2 +1,11 @@
+1.0.1 2026-10-22
+  - electrodes.tsv and coordsystem.json added for the 9 UMCU recordings, copied unchanged from on004080 (same Utrecht group); electrodes.json describes the extra columns, among them seizure onset zone (`soz`) and resection (`resected`).
+  - README: section 'Electrode tables of the UMCU recordings'.
+  - Add a source-neutral headbox column Description in root channels.json; no channel values or hardware mapping are inferred or recoded.
+  - channels.tsv of the 5 MEF 3 recording(s): rows in the order the MEF 3 readers (pymef, MNE read_raw_mef) return the channels, sorted by name, instead of acquisition order; mne_bids read_raw_bids stopped with "Channel mismatch" before. Rows unchanged.
+  - README: section 'Channel order of the MEF 3 recordings'.
+  - channels.tsv: 17 rows with type 'n/a' (unconnected inputs C<n>, status bad) set to MISC (2 files).
+  - README: section 'Channel types'.
+
 1.0.0 2023-12-30
   - Initial version
