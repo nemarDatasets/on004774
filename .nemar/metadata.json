@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Automatic Evoked Response Detection (ER-Detect) dataset",
-  "description": "The Automatic Evoked Response Detection (ER-Detect) dataset contains intracranial EEG recordings collected during single-pulse electrical stimulation at the Mayo Clinic (Rochester, MN, USA) and the University Medical Center Utrecht (The Netherlands). It supports the development and evaluation of automated detection of stimulation-evoked cortico-cortical responses in epilepsy patients. The data are organized in BIDS format.",
+  "description": "The ER-Detect dataset contains intracranial EEG recordings of cortico-cortical evoked potentials (CCEP) elicited by single-pulse electrical stimulation in patients with epilepsy. Data were collected at Mayo Clinic and the University Medical Center Utrecht to support the development and evaluation of automatic evoked response detection. The dataset is organized in BIDS format and includes channel and electrode information, such as seizure onset zone and resection status for the Utrecht recordings.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -19,18 +19,13 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
+      "term": "iEEG"
     },
     {
-      "term": "electrocorticography"
+      "term": "cortico-cortical evoked potentials"
     },
     {
       "term": "single-pulse electrical stimulation"
-    },
-    {
-      "term": "Evoked Potentials",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
     },
     {
       "term": "Epilepsy",
@@ -38,7 +33,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "cortico-cortical evoked potentials"
+      "term": "evoked response detection"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     }
   ],
   "related_identifiers": [
@@ -90,8 +90,7 @@
     ".tsv",
     ".txt",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "807f536b949357a59e0d4a5b71ec6e72c03f367b33773605c74f315c9f1cc4c7"
+  "source_hash": "c414181c3111aca7045793949cfafb9afa2242d32f6a82a2abede2f85532051f"
 }
